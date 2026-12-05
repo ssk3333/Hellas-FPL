@@ -6,10 +6,11 @@ name: Weekly email
 # whether this week's email has already gone out (data/weekly_state.json).
 # This also absorbs GitHub Actions' cron delay, which can be several minutes.
 on:
-  schedule:
-    # Every hour at :05 UTC. Offset from the other two workflows so their
-    # commits-back-to-main don't collide (see site-rebuild.yml).
-    - cron: "5 * * * *"
+  # PAUSED: schedule disabled. To resume, uncomment the three lines below.
+  # schedule:
+  #   # Every hour at :05 UTC. Offset from the other workflows so their
+  #   # commits-back-to-main don't collide (see site-rebuild.yml).
+  #   - cron: "5 * * * *"
   workflow_dispatch:
     inputs:
       force:
